@@ -1,0 +1,8 @@
+{
+  "appId": "com.mybank.boi",
+  "appName": "Bank of Ireland",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
